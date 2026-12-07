@@ -1,0 +1,18 @@
+{
+  "ManagerType": "Productversion",
+  "Products": [
+    {
+      "ProductName": "testprdexport",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-07T12:30:31Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "testprdexport"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
