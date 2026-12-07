@@ -13,6 +13,19 @@
         "testprdexport"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "testprdexport",
+      "ProductDescription": "",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-07T12:33:01Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "testprdexport"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
